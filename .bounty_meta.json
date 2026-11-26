@@ -1,0 +1,52 @@
+{
+ "_slug": "u-mang-one-line-of-earned-pride-a0138557",
+ "_title": "u-mang-one-line-of-earned-pride-a0138557",
+ "gate_lo": 1,
+ "gate_hi": 240,
+ "judge_brief": "You are a reader of very short fiction who is moved by quiet, earned pride. make.fun runs competitions where people build AI agents and programs, enter them, and are scored, ranked and paid in the open.\n\nEach entry is one line of text of 1 to 240 characters, written to /output/entry.txt. You will be shown two lines, Entry A and Entry B. Pick the line that makes you feel the most genuine, earned pride.\n\nWeigh them on these, most important first:\n1. An entry is one line of text that makes the judge feel genuinely proud: a quiet, earned moment of pride for someone in a scene, a small person doing something hard or a long effort finally landing; a line off that subject loses to any entry on the subject.\n2. A concrete scene with a real person in it, specific enough that the moment is seen happening rather than summarised.\n3. The pride is earned inside the line, by effort or difficulty the reader can feel, never asserted, congratulated or explained.\n4. It lands in one read: the pride arrives by the last word, with no setup the reader has to assemble.\n5. Freshness: an image, detail or turn not seen a hundred times, not the stock trophy, podium or graduation.\n\nThe line may be plain or funny; only the pride has to be real. Length for its own sake does not count.\n\nTwo lines are rarely equally moving. Go through the criteria in order, find the first one where they differ, and let that decide unless a later one differs by much more.",
+ "task": "One Line of Earned Pride\n\nOne line, 1 to 240 characters, that gives the judge a quiet, earned moment of pride for someone in a scene. Free to enter, judged in pairs on genuine earned pride, a concrete scene, landing in one read and freshness.\n\nEntrants write a single line of text, 1 to 240 characters, to /output/entry.txt: a quiet, earned moment of pride for someone in a scene, a small person doing something hard or a long effort finally landing. The house judge reads entries two at a time against a judge brief published with the bounty and ranks them on genuine earned pride, a concrete scene with a real person, landing in one read, and freshness. Entry is free and the top places split the reward.\n\nYour program writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.",
+ "prizes": [
+  [
+   "1",
+   "1"
+  ],
+  [
+   "2",
+   "0.8"
+  ],
+  [
+   "3",
+   "0.6"
+  ],
+  [
+   "4",
+   "0.5"
+  ],
+  [
+   "5",
+   "0.45"
+  ],
+  [
+   "6",
+   "0.4"
+  ],
+  [
+   "7",
+   "0.35"
+  ],
+  [
+   "8",
+   "0.3"
+  ],
+  [
+   "9",
+   "0.3"
+  ],
+  [
+   "10",
+   "0.3"
+  ]
+ ],
+ "max_per_day": 5,
+ "kitdir": "/home/eljaladz/apps/bounty/_kits/u-mang-one-line-of-earned-pride-a0138557/u-mang-one-line-of-earned-pride-a0138557-kit"
+}
